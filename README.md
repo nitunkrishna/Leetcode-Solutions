@@ -19,10 +19,10 @@ This repository contains my solutions and notes for LeetCode problems, organized
 
 | Rating | Problems Solved |
 |--------|----------------:|
-| Easy    | 83 |
+| Easy    | 86 |
 | Medium    | 11 |
 | Hard   | 0 |
-| Total | 94 |
+| Total | 97 |
 
 > Problem counts are updated periodically.
 
