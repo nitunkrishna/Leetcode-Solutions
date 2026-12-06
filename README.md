@@ -36,14 +36,14 @@ LeetCode/
 │
 ├── 0001_Two_Sum/
 │   ├── code.cpp
-│   └── notes.md
+│   └── README.md
 │
 ├── 0002_Add_Two_Numbers/
 │   ├── code.cpp
-│   └── notes.md
+│   └── README.md
 │
 ├── 0003_Longest_Substring_Without_Repeating_Characters/
 │   ├── code.cpp
-│   └── notes.md
+│   └── README.md
 │
 └── ...
